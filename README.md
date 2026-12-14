@@ -1,5 +1,11 @@
 # distill-skills
 
+<p align="center">
+  <a href="https://img.shields.io/badge/Agent-Skills-6E56CF"><img src="https://img.shields.io/badge/Agent-Skills-6E56CF" alt="Agent Skills"></a>
+  <a href="https://img.shields.io/badge/Format-Markdown-000000"><img src="https://img.shields.io/badge/Format-Markdown-000000?logo=markdown&logoColor=white" alt="Knowledge Base"></a>
+  <a href="https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue" alt="PolyForm Noncommercial"></a>
+</p>
+
 **个人 Agent Skill 统一管理仓库** —— 汇聚由经典书籍、专业课程、实用工具及人物语料中深度蒸馏的 Agent Skills。通过结构化与能力化沉淀，打造开箱即用的个人外脑知识资产。
 
 * **核心代表作**：`psychology-system`（心理学体系化技能）、`nsca-5th`（体能与力量训练科学）
